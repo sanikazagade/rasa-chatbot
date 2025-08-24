@@ -1,0 +1,21 @@
+version: "3.1"
+stories:
+- story: book a flight
+  steps:
+    - intent: book_flight
+    - action: action_book_flight
+
+- story: custom greet
+  steps:
+    - intent: custom_greet
+    - action: action_custom_greet
+
+- story: cancel a flight
+  steps:
+    - intent: cancel_flight
+    - action: action_cancel_flight
+
+- story: check flight status
+  steps:
+    - intent: check_status
+    - action: action_check_status

@@ -1,0 +1,12 @@
+version: "3.1"
+
+responses:
+  utter_greet:
+  - text: "Hello! How can I help you today?"
+  
+  utter_goodbye:
+  - text: "Goodbye! Have a great day!"
+  - text: "See you later!"
+
+  utter_book_flight:
+    - text: "Sure! Where would you like to fly from?" 

@@ -1,0 +1,63 @@
+version: "3.1"
+intents:
+  - greet
+  - goodbye
+  - book_flight
+  - cancel_flight
+  - check_status
+  - inform
+  - custom_greet
+
+entities:
+  - destination
+  - date
+  - class
+  - passenger
+  - name
+
+slots:
+  destination:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: destination
+  date:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: date
+  class:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: class
+  passenger:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: passenger
+  name:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: name
+
+responses:
+  utter_greet:
+    - text: "Hello! How can I assist you with your travel today?"
+  utter_goodbye:
+    - text: "Goodbye! Safe travels."
+  utter_ask_destination:
+    - text: "Where would you like to fly to?"
+  utter_ask_date:
+    - text: "When do you want to travel?"
+  utter_ask_class:
+    - text: "Which class do you prefer (economy/business)?"
+  utter_ask_passenger:
+    - text: "Who is the ticket for?"
+
+actions:
+  - action_book_flight
+  - action_cancel_flight
+  - action_check_status
+  - action_custom_greet

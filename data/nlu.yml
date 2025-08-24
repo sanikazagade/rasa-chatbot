@@ -1,0 +1,46 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hello
+    - hi
+    - good morning
+    - hey there
+
+- intent: custom_greet
+  examples: |
+    - My name is [Vineet](name)
+    - I am [John](name)
+    - [Alice](name)
+    - Call me [Bob](name)
+    - [Charlie](name)
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+
+- intent: book_flight
+  examples: |
+    - I want to book a flight to [Paris](destination)
+    - Book a flight to [London](destination) on [2024-09-01](date)
+    - I need a business class ticket to [New York](destination) for [tomorrow](date)
+    - Book a flight for [John Doe](passenger) to [Berlin](destination)
+
+- intent: cancel_flight
+  examples: |
+    - Cancel my flight to [Paris](destination)
+    - I want to cancel my booking
+
+- intent: check_status
+  examples: |
+    - What's the status of my flight to [London](destination)?
+    - Is my flight to [New York](destination) on time?
+
+- intent: inform
+  examples: |
+    - [Paris](destination)
+    - [2024-09-01](date)
+    - [business](class)
+    - [John Doe](passenger)
