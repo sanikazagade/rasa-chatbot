@@ -27,6 +27,20 @@ nlu:
     - Book a flight to [London](destination) on [2024-09-01](date)
     - I need a business class ticket to [New York](destination) for [tomorrow](date)
     - Book a flight for [John Doe](passenger) to [Berlin](destination)
+    - Book a flight to [Tokyo](destination) for [Alice](passenger) in [economy](class) class
+    - Can you book a flight for [Bob](passenger) to [Rome](destination) on [next Monday](date)?
+    - I want to fly to [Sydney](destination)
+    - Book a ticket for [Charlie](passenger)
+    - I want to travel on [2024-10-10](date)
+    - Please book a [business](class) class ticket
+    - Book a flight
+    - I need a ticket to [Dubai](destination) in [economy](class)
+    - Book a flight for [Eve](passenger) on [Friday](date)
+    - Reserve a seat to [Madrid](destination)
+    - I want to book a flight for [John Doe](passenger) in [business](class) class
+    - Book a flight to [Paris](destination) for [tomorrow](date)
+    - I want to book a flight in [economy](class) class
+    - Book a flight for [Alice](passenger) to [Berlin](destination) in [business](class) class on [2024-09-15](date)
 
 - intent: cancel_flight
   examples: |
@@ -40,7 +54,11 @@ nlu:
 
 - intent: inform
   examples: |
-    - [Paris](destination)
-    - [2024-09-01](date)
-    - [business](class)
-    - [John Doe](passenger)
+    - The destination is [Paris](destination)
+    - I want to travel on [2024-09-01](date)
+    - I prefer [business](class) class
+    - The passenger name is [John Doe](passenger)
+    - My destination is [London](destination)
+    - Please book for [Alice](passenger)
+    - I want economy class
+    - The date is [tomorrow](date)

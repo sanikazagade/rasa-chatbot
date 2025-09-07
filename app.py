@@ -15,7 +15,6 @@ def get_bot_response():
     headers = {'Content-type' : 'application/json', 'Accept' : 'text/plain'}
     response = requests.post('http://localhost:5005/webhooks/rest/webhook', data = data, headers = headers)
     response = response.json()
-    print(response)
     return str(response[0]['text'])
 
 if __name__ == "__main__":

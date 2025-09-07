@@ -28,22 +28,20 @@ class ActionBookFlight(Action):
         flight_class = tracker.get_slot("class")
         passenger = tracker.get_slot("passenger")
 
-        missing = []
         if not destination:
-            missing.append("destination")
+            dispatcher.utter_message(template="utter_ask_destination")
+            return []
         if not date:
-            missing.append("date")
+            dispatcher.utter_message(template="utter_ask_date")
+            return []
         if not flight_class:
-            missing.append("class")
+            dispatcher.utter_message(template="utter_ask_class")
+            return []
         if not passenger:
-            missing.append("passenger")
-
-        if missing:
-            for slot in missing:
-                dispatcher.utter_message(template=f"utter_ask_{slot}")
+            dispatcher.utter_message(template="utter_ask_passenger")
             return []
         dispatcher.utter_message(
-            text=f"Flight booked for {passenger} to {destination} on {date} in {flight_class} class!"
+            text=f"Flight booked  to {destination} on {date} in {flight_class} class!"
         )
         return []
 
